@@ -2,8 +2,8 @@
     "name": "HMV Soluciones - Luis Arturo Munguía Valdés",
     "short_name": "HMV Luis Arturo Munguia",
     "description": "Tarjeta digital oficial de HMV Soluciones - Transformación Digital y Software a Medida.",
-    "start_url": "/hmv-luis-arturo-munguia/index.html",
-    "scope": "/hmv-luis-arturo-munguia/",
+    "start_url": "./index.html",
+    "scope": "./",
     "display": "standalone",
     "background_color": "#050505",
     "theme_color": "#c9e27e",
@@ -22,6 +22,9 @@
             "purpose": "any maskable"
         }
     ],
-    "categories": ["business", "technology"],
+    "categories": [
+        "business",
+        "technology"
+    ],
     "prefer_related_applications": false
 }
